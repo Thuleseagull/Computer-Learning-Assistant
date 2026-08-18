@@ -1,0 +1,5 @@
+chat_model_name: qwen3-max
+embedding_model_name: text-embedding-v4
+# 成本估算单价（元/千token，估算值，以阿里云官方计费为准）
+llm_input_price_per_1k: 0.0024
+llm_output_price_per_1k: 0.0096

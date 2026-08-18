@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# ChromaDB (向量数据库文件，本地生成)
+chroma_db/
+rag/chroma_db/
+agent/chroma_db/
+
+# MD5 去重记录 (本地生成)
+md5.text
+
+# 日志文件
+logs/
+
+# 环境变量
+.env
+
+# OS
+.DS_Store
+Thumbs.db
